@@ -68,6 +68,6 @@ The package's `repository` field must match the public GitHub repository for pro
 
 - `.github/workflows/ci.yml` — typecheck, tests, and npm package contents check on pushes and pull requests.
 - `.github/workflows/release-please.yml` — Release Please and trusted npm publishing.
-- `.github/dependabot.yml` — weekly updates for GitHub Actions and npm dependencies.
+- `.github/dependabot.yml` — weekly updates for GitHub Actions and Bun dependencies.
 - `release-please-config.json` — Release Please configuration.
 - `.release-please-manifest.json` — current released version.

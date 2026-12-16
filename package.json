@@ -1,0 +1,52 @@
+{
+  "name": "opencode-web-providers",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that replaces webfetch with cloud or custom fetch providers, adds custom websearch providers, and falls back to the built-in fetch.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "webfetch",
+    "websearch",
+    "firecrawl",
+    "tavily",
+    "tinyfish",
+    "parallel",
+    "exa"
+  ],
+  "homepage": "https://github.com/d0nj/opencode-web-providers#readme",
+  "bugs": {
+    "url": "https://github.com/d0nj/opencode-web-providers/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/d0nj/opencode-web-providers.git"
+  },
+  "author": "d0nj",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "check": "bun run typecheck && bun test",
+    "prepublishOnly": "bun run check"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,7 @@
+.slim/deepwork/
+node_modules/
+coverage/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
